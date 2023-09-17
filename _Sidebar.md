@@ -1,8 +1,5 @@
 [![Config](https://img.shields.io/badge/Config-1.1.3-R.svg)](/docs/Config.md)
-
-- abstracted and contained config layer
-- `ini`, `toml`, `json` file support
-- `bool`, `int64_t`, `double`, `string` type support
-- built in array support
-- multiple file loads
-- generate default file
+[![Hook](https://img.shields.io/badge/Hook-2.5.0-R.svg)](/docs/Hook.md)
+[![Logger](https://img.shields.io/badge/Logger-1.2.1-R.svg)](/docs/Logger.md)
+[![Utility](https://img.shields.io/badge/Utility-untracked-R.svg)](/docs/Utility.md)
+[![Extra(For SKSE)](https://img.shields.io/badge/Extra-1.0.0-R.svg)](/docs/Extra.md)  
