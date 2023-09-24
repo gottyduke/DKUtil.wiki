@@ -20,7 +20,7 @@ Some utilitarian headers to help with x64 native plugin development
     - virtual method table swap
     - import address table swap
     - simple function hook (write_call/write_branch)
-    - non-volatile call (WPO/LTCG enabled hooks)
+    - non-volatile call (LTO enabled hooks)
     - various usefully gathered utils
 + [Logger](/docs/Logger.md)
     - logging macros
