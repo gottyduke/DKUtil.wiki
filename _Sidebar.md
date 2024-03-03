@@ -1,4 +1,5 @@
-### [Config](https://github.com/gottyduke/DKUtil/wiki/1.-Config)
+### [Config](https://github.com/gottyduke/DKUtil/wiki/1.0-Config)
+### [Config: Schema](https://github.com/gottyduke/DKUtil/wiki/1.1-Config:-Schema-Parser)
 ### [Hook: Memory Edit](https://github.com/gottyduke/DKUtil/wiki/2.0-Hook:-Memory-Editing)
 ### [Hook: Address Fetching](https://github.com/gottyduke/DKUtil/wiki/2.1-Hook:-Address-Fetching) 
 ### [Hook: Relocation](https://github.com/gottyduke/DKUtil/wiki/2.2-Hook:-Relocation-Hook)
