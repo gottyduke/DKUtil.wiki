@@ -1,1 +1,1 @@
-T
++ [Config](https://github.com/gottyduke/DKUtil/wiki/1.-Config)
