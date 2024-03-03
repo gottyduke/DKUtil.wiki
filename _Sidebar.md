@@ -8,3 +8,10 @@
 ### [Hook: VTable Swap](https://github.com/gottyduke/DKUtil/wiki/2.6-Hook:-VTable-Swap)
 ### [Hook: IAT Swap](https://github.com/gottyduke/DKUtil/wiki/2.7-Hook:-IAT-Hook)
 ### [Hook: LTO-Enabled](https://github.com/gottyduke/DKUtil/wiki/2.8-Hook:-LTO-Enabled-Hook)
+### [Hook: Callsite Logging](https://github.com/gottyduke/DKUtil/wiki/2.9-Hook:-Runtime-Callsite-Logging)
+### [Logger](https://github.com/gottyduke/DKUtil/wiki/3.-Logger)
+### [Util: enumeration](https://github.com/gottyduke/DKUtil/wiki/4.0-Utility:-enumeration)
+### [Util: struct/tuple casts](https://github.com/gottyduke/DKUtil/wiki/4.1-Utility:-struct_cast-&-tuple_cast)
+### [Util: string](https://github.com/gottyduke/DKUtil/wiki/4.2-Utility:-string)
+### [Extra: SKSE addon](https://github.com/gottyduke/DKUtil/wiki/5-Extra:-serializable(SKSE))
+
