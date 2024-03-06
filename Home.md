@@ -1,6 +1,6 @@
 <h1 align="center">DKUtil</h1>
 
-## [New wiki has moved here!](https://gottyduke.github.io/DKUtil/dkutil/about)
+## [New wiki has moved here!](https://gottyduke.github.io/DKUtil)
 
 Some utilitarian headers to help with x64 native plugin development
 
